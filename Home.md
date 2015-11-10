@@ -7,10 +7,7 @@
     Command.cmt_toggle_stream      Plugin-command for commenting from-to
     Command.duplicate              Plugin-command for duplicate text
 
-    version                        Py-function
-    get_app_default_opts           Py-function
-    get_opt                        Py-function
-    set_opt                        Py-function
+    See [Functions for plugins](https://github.com/kvichans/cudax_lib/wiki/cudax_lib,-functions-for-plugins#cudax_lib-functions-for-plugins)
 
 #### Command.cmt_toggle_line_1st
 * Plugin-command.
