@@ -10,6 +10,21 @@
 #### get_opt
 * Py-function, only for plugins.
 * `get_opt(path, def_value=None, lev=CONFIG_LEV_ALL, ed=ed)`
+  * `path` Simple value (e.g. "tab_size") or "/"-separated path inside JSON tree.
+  * `def_value` For return if no such option.
+  * `lev` Constant from list 
+    * `CONFIG_LEV_ALL` Get most overrided value. 
+    * `CONFIG_LEV_DEF` Get value from `default.json`.
+    * `CONFIG_LEV_USER` Get overrided value from `user.json`. 
+    * `CONFIG_LEV_LEX` Get overrided value from `lexer <LEXER>.json`. 
+    * `CONFIG_LEV_FILE` Get overrided value from current editor properties (`ed.get_prop`).
+* _Overrided value_ means than if no setting at some level than use upper level: def<=user<=lexer<=file
+* Editor properties (e.g. level `CONFIG_LEV_FILE`) havent all options from `default.json` but only these:
+  * `tab_size`
+  * `tab_spaces`
+  * `wrap_mode`
+  * `unprinted_***`
+* From `user.json` (level `CONFIG_LEV_USER`) and from `lexer <LEXER>.json` (level `CONFIG_LEV_LEX`) you can ask more options than from `default.json` (level `CONFIG_LEV_DEF`). New options can be added with `set_opt` or with direct editing.
 
 #### set_opt
 * Py-function, only for plugins.
