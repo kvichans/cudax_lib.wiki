@@ -1,5 +1,5 @@
 # Content
-1. `version` Info of current [lib version](https://github.com/kvichans/cudax_lib/wiki/Functions-for-plugins/_edit#version).
+1. `version` Info of current [cudax_lib version](https://github.com/kvichans/cudax_lib/wiki/Functions-for-plugins/_edit#version).
 2. `get_opt` [Get](https://github.com/kvichans/cudax_lib/wiki/Functions-for-plugins/_edit#get_opt) value of option from overrided options def<=user<=lexer<=file
 3. `set_opt` [Add/Update/Remove](https://github.com/kvichans/cudax_lib/wiki/Functions-for-plugins/_edit#set_opt) value of option from overrided options def<=user<=lexer<=file
 
@@ -10,6 +10,7 @@
 #### get_opt
 * Py-function, only for plugins.
 * `get_opt(path, def_value=None, lev=CONFIG_LEV_ALL, ed=ed)`
+  * Return overrided value of option or `def_value`.
   * `path` Simple value (e.g. "tab_size") or "/"-separated path inside JSON tree.
   * `def_value` For return if no such option.
   * `lev` Constant from list 
@@ -19,11 +20,12 @@
     * `CONFIG_LEV_LEX` Get overrided value from `lexer <LEXER>.json`. 
     * `CONFIG_LEV_FILE` Get overrided value from current editor properties (`ed.get_prop`).
 * _Overrided value_ means than if no setting at some level than use upper level: def<=user<=lexer<=file
-* Editor properties (e.g. level `CONFIG_LEV_FILE`) havent all options from `default.json` but only these:
+* Editor properties (level `CONFIG_LEV_FILE`) havent all options from `default.json` but only these:
   * `tab_size`
   * `tab_spaces`
   * `wrap_mode`
   * `unprinted_***`
+* `CONFIG_LEV_ALL` is same as `CONFIG_LEV_FILE`.
 * From `user.json` (level `CONFIG_LEV_USER`) and from `lexer <LEXER>.json` (level `CONFIG_LEV_LEX`) you can ask more options than from `default.json` (level `CONFIG_LEV_DEF`). New options can be added with `set_opt` or with direct editing.
 
 #### set_opt
