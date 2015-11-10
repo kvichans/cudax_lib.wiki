@@ -37,11 +37,3 @@
 * Options from `default.json` [user/lexer]:
   * `"duplicate_full_line_if_no_sel":true` If value is `true` and no selection then current line will be duplicated
   * `"duplicate_move_down": true` If value is `true` and no selection then caret moves to new line.
-
-#### get_opt
-* Py-function, only for plugins.
-* `get_opt(path, def_value=None, lev=CONFIG_LEV_ALL, ed=ed)`
-
-#### set_opt
-* Py-function, only for plugins.
-* `set_opt(path, value, lev=CONFIG_LEV_USER, ed=ed)`
