@@ -7,7 +7,7 @@
     Command.cmt_toggle_stream      Plugin-command for commenting from-to
     Command.duplicate              Plugin-command for duplicate text
 
-    See [Functions for plugins](https://github.com/kvichans/cudax_lib/wiki/cudax_lib,-functions-for-plugins#cudax_lib-functions-for-plugins)
+See also [Functions for plugins](https://github.com/kvichans/cudax_lib/wiki/cudax_lib,-functions-for-plugins#cudax_lib-functions-for-plugins)
 
 #### Command.cmt_toggle_line_1st
 * Plugin-command.
