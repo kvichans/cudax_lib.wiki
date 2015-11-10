@@ -31,3 +31,11 @@
 #### set_opt
 * Py-function, only for plugins.
 * `set_opt(path, value, lev=CONFIG_LEV_USER, ed=ed)`
+  * Add or update value for the path (if `value is not None`).
+  * Remove value for the path (if `value is None`).
+  * Return `value` or `None` if fail.
+  * `path` Simple value (e.g. "tab_size"). _Complex path isnt supported yet._
+  * `value` New value or (if `None`) the sign for removing.
+  * `lev` Constant from list 
+    * `CONFIG_LEV_USER` Modify file `user.json`. 
+    * `CONFIG_LEV_LEX` Modify file `lexer <LEXER>.json`. 
