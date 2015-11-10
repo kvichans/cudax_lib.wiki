@@ -2,12 +2,34 @@
 **cudax_lib** is a library of inside plugins for text editor [CudaText](https://github.com/Alexey-T/CudaText).
 
 ### Content
-Command.cmt_toggle_line_1st
-Command.cmt_toggle_line_body
-Command.cmt_toggle_stream
-Command.duplicate
+    Command.cmt_toggle_line_1st    Plugin-command for commenting line
+    Command.cmt_toggle_line_body   Plugin-command for commenting line
+    Command.cmt_toggle_stream      Plugin-command for commenting from-to
+    Command.duplicate              Plugin-command for duplicate text
 
-version
-get_app_default_opts
-get_opt
-set_opt
+    version                        Py-function
+    get_app_default_opts           Py-function
+    get_opt                        Py-function
+    set_opt                        Py-function
+
+#### Command.cmt_toggle_stream
+* Plugin-command.
+* Add or remove current lexer _open-sign_ and _close-sign_ at the bounds of selected text. 
+* Options from `default.json` [user/lexer]:
+  * `"comment_full_line_if_no_sel":true` If value is `true` and no selection then current line will be [un]commented
+  * `"comment_move_down": true` If value is `true` and no selection then caret moves to next line.
+
+#### Command.cmt_toggle_line_body
+* Plugin-command.
+* Add or remove current lexer commenting sign before first non-blank char for each selected lines.
+* Options from `default.json` [user/lexer]:
+  * `"comment_save_column":false` If value is `true` then adding or removing of commenting sign will try to save other positions.
+  * `"comment_equal_column":false` If value is `true` and several lines are selected then most right shared column is used.
+  * `"comment_move_down": true` If value is `true` and only one line changed then caret moves to next line.
+
+#### Command.cmt_toggle_line_1st
+* Plugin-command.
+* Add or remove current lexer commenting sign at start for each selected lines.
+* Options from `default.json` [user/lexer]:
+  * `"comment_save_column":false` If value is `true` then adding or removing of commenting sign will try to save other positions.
+  * `"comment_move_down": true` If value is `true` and only one line changed then caret moves to next line.
