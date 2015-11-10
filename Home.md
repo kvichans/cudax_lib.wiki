@@ -2,10 +2,10 @@
 **cudax_lib** is a library of inside plugins for text editor [CudaText](https://github.com/Alexey-T/CudaText).
 
 ### Content
-    Command.cmt_toggle_line_1st    Plugin-command for commenting line
-    Command.cmt_toggle_line_body   Plugin-command for commenting line
-    Command.cmt_toggle_stream      Plugin-command for commenting from-to
-    Command.duplicate              Plugin-command for duplicate text
+1. `Command.cmt_toggle_line_1st`    Plugin-command for [commenting line](https://github.com/kvichans/cudax_lib/wiki/Home/_edit#commandcmt_toggle_line_1st)
+2. `Command.cmt_toggle_line_body`   Plugin-command for [commenting line](https://github.com/kvichans/cudax_lib/wiki/Home/_edit#commandcmt_toggle_line_body)
+3. `Command.cmt_toggle_stream`      Plugin-command for [commenting from-to](https://github.com/kvichans/cudax_lib/wiki/Home/_edit#commandcmt_toggle_stream)
+4. `Command.duplicate`              Plugin-command for [duplicate text](https://github.com/kvichans/cudax_lib/wiki/Home/_edit#commandduplicate)
 
 See also [Functions for plugins](https://github.com/kvichans/cudax_lib/wiki/Functions-for-plugins)
 
