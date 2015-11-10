@@ -15,7 +15,10 @@ See also [Functions for plugins](https://github.com/kvichans/cudax_lib/wiki/Func
 * Options from `default.json` [user? lexer?]:
   * `"comment_save_column":false` If value is `true` then adding or removing of commenting sign will try to save other positions.
   * `"comment_move_down": true` If value is `true` and only one line changed then caret moves to next line.
-* If many lines are selected (by long or vertical selection or by carets) the first gives the action (comment or uncomment) for the all.
+* If many lines are selected (by long or vertical selection or by carets) the first gives the action (_commenting_ or _uncommenting_) for the all.
+* Uncommenting removes the comment sign not only at first position.
+* Commenting (when many lines are selected) always adds the comment sign at first position even if the sign exists.
+* Double applying must gives the source text.
 
 #### Command.cmt_toggle_line_body
 * Plugin-command.
@@ -25,6 +28,7 @@ See also [Functions for plugins](https://github.com/kvichans/cudax_lib/wiki/Func
   * `"comment_equal_column":false` If value is `true` and several lines are selected then most right shared column is used.
   * `"comment_move_down": true` If value is `true` and only one line changed then caret moves to next line.
 * If many lines are selected (by long or vertical selection or by carets) the first gives the action (comment or uncomment) for the all.
+* Double applying must gives the source text.
 
 #### Command.cmt_toggle_stream
 * Plugin-command.
