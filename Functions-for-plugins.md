@@ -1,7 +1,7 @@
 # Content
-1. `version` Info of current [cudax_lib version](https://github.com/kvichans/cudax_lib/wiki/Functions-for-plugins/_edit#version).
-2. `get_opt` [Get](https://github.com/kvichans/cudax_lib/wiki/Functions-for-plugins/_edit#get_opt) value of option from overrided options def<=user<=lexer<=file
-3. `set_opt` [Add/Update/Remove](https://github.com/kvichans/cudax_lib/wiki/Functions-for-plugins/_edit#set_opt) value of option from overrided options def<=user<=lexer<=file
+1. `version` Info of current [cudax_lib version](https://github.com/kvichans/cudax_lib/wiki/Functions-for-plugins#version).
+2. `get_opt` [Get](https://github.com/kvichans/cudax_lib/wiki/Functions-for-plugins#get_opt) value of option from overrided options def<=user<=lexer<=file
+3. `set_opt` [Add/Update/Remove](https://github.com/kvichans/cudax_lib/wiki/Functions-for-plugins#set_opt) value of option from overrided options def<=user<=lexer<=file
 
 #### version
 * Py-function, only for plugins.
