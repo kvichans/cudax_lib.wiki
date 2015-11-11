@@ -1,5 +1,5 @@
 # cudax_lib
-**cudax_lib** is a library of inside plugins for text editor [CudaText](https://github.com/Alexey-T/CudaText).
+**cudax_lib** is a library of preinstalled plugins for text editor [CudaText](https://github.com/Alexey-T/CudaText).
 
 ### Content
 1. `Command.cmt_toggle_line_1st`    Plugin-command for [commenting line](https://github.com/kvichans/cudax_lib/wiki/Home/_edit#commandcmt_toggle_line_1st)
