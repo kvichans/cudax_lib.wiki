@@ -50,4 +50,4 @@ See also [Functions for plugins](https://github.com/kvichans/cudax_lib/wiki/Func
 * Change menu items by config file
 * Options from `default.json` [for override at user/lexer]:
   * `"config_menus_from": ""` If value is not empty it's name of json-file into dir `settings`.
-* Config file format.
+* Config file [format](https://github.com/kvichans/cudax_lib/wiki/Format-for-configure-menu).
