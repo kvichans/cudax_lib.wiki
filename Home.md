@@ -6,6 +6,7 @@
 2. `Command.cmt_toggle_line_body`   Plugin-command for [commenting line](https://github.com/kvichans/cudax_lib/wiki/#commandcmt_toggle_line_body)
 3. `Command.cmt_toggle_stream`      Plugin-command for [commenting from-to](https://github.com/kvichans/cudax_lib/wiki/#commandcmt_toggle_stream)
 4. `Command.duplicate`              Plugin-command for [duplicate text](https://github.com/kvichans/cudax_lib/wiki/#commandduplicate)
+5. `Command.config_menus`           Plugin-command for [change menu items](https://github.com/kvichans/cudax_lib/wiki/#commandconfig_menus)
 
 See also [Functions for plugins](https://github.com/kvichans/cudax_lib/wiki/Functions-for-plugins)
 
@@ -43,3 +44,10 @@ See also [Functions for plugins](https://github.com/kvichans/cudax_lib/wiki/Func
 * Options from `default.json` [for override at user/lexer]:
   * `"duplicate_full_line_if_no_sel":true` If value is `true` and no selection then current line will be duplicated
   * `"duplicate_move_down": true` If value is `true` and no selection then caret moves to new line.
+
+#### Command.config_menus
+* Plugin-command.
+* Change menu items by config file
+* Options from `default.json` [for override at user/lexer]:
+  * `"config_menus_from": ""` If value is not empty it's name of json-file into dir `settings`.
+* Config file format.
